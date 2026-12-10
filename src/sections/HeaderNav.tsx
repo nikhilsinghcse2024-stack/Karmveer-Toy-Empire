@@ -115,9 +115,9 @@ export function HeaderNav({ lang, onToggleLang, onNavigateSection }: HeaderNavPr
           >
             <BrandMark size={44} />
             <span className="flex flex-col font-display text-[11px] font-extrabold leading-[1.02] tracking-tight text-[#151A3D] md:hidden">
-              <span>Karmveer</span>
-              <span>Toy</span>
-              <span>Empire</span>
+              {SITE_CONFIG.brandName.split(" ").map((word, idx) => (
+                <span key={idx}>{word}</span>
+              ))}
             </span>
             <span className="hidden md:inline font-display text-lg font-bold tracking-tight text-[#151A3D] whitespace-nowrap shrink-0">
               {SITE_CONFIG.brandName}
