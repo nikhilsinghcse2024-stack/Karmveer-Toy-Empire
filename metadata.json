@@ -1,0 +1,6 @@
+{
+  "name": "Karmaveer Toy Empire",
+  "description": "A large toy showroom in Adgaon, Nashik offering thousands of toys under one roof — electric ride-on cars, RC cars, Hot Wheels, educational games, and birthday gifts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
