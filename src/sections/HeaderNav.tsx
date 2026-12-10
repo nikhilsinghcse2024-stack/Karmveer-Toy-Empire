@@ -102,8 +102,8 @@ export function HeaderNav({ lang, onToggleLang, onNavigateSection }: HeaderNavPr
 
       {/* Floating Glass Navbar */}
       <header className="sticky top-0 z-40 px-3 pt-2.5 sm:px-6 lg:px-8 pointer-events-none">
-        <div className="pointer-events-auto mx-auto flex max-w-6xl items-center justify-between gap-3 md:gap-8 rounded-full border border-[#151A3D]/10 bg-[#FFF9F0]/88 px-2.5 py-1.5 sm:px-4 sm:py-2 shadow-[0_8px_28px_rgba(21,26,61,0.08)] backdrop-blur-md">
-          {/* Zone 1: Brand mark pill (plus wordmark on desktop) */}
+        <div className="pointer-events-auto mx-auto flex max-w-6xl items-center justify-between gap-2 sm:gap-3 md:gap-8 rounded-full border border-[#151A3D]/10 bg-[#FFF9F0]/88 px-2.5 py-1.5 sm:px-4 sm:py-2 shadow-[0_8px_28px_rgba(21,26,61,0.08)] backdrop-blur-md">
+          {/* Zone 1: Brand mark pill + stacked mobile title / single-line desktop wordmark */}
           <a
             href="#top"
             onClick={(e) => {
@@ -111,9 +111,14 @@ export function HeaderNav({ lang, onToggleLang, onNavigateSection }: HeaderNavPr
               window.scrollTo({ top: 0, behavior: "smooth" });
             }}
             aria-label={`${SITE_CONFIG.brandName} Home`}
-            className="flex items-center gap-2.5 shrink-0 rounded-full focus-visible:outline-offset-4"
+            className="flex items-center gap-2 sm:gap-2.5 shrink-0 rounded-full focus-visible:outline-offset-4"
           >
             <BrandMark size={44} />
+            <span className="flex flex-col font-display text-[11px] font-extrabold leading-[1.02] tracking-tight text-[#151A3D] md:hidden">
+              <span>Karmveer</span>
+              <span>Toy</span>
+              <span>Empire</span>
+            </span>
             <span className="hidden md:inline font-display text-lg font-bold tracking-tight text-[#151A3D] whitespace-nowrap shrink-0">
               {SITE_CONFIG.brandName}
             </span>
